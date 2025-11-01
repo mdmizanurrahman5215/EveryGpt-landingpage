@@ -1,10 +1,11 @@
 import React from 'react'
-import SignUp from '../components/auth/SignUp'
+
+
 
 const ChatBot = () => {
   return (
     <div>
-      <SignUp/>
+   ChatBot
     </div>
   )
 }

@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import assets from "../assets/assets";
-import { NavLink } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import { GiHamburgerMenu } from "react-icons/gi";
 import { IoClose } from "react-icons/io5";
 
@@ -35,7 +35,7 @@ const Navbar = () => {
           </NavLink>
         </ul>
         <button className="hidden md:block px-6 py-1 rounded-full bg-gradient-to-r from-[#615FFF] to-[#AD46FF] cursor-pointer uppercase text-white">
-          Join
+        <Link to="/signup">  Join</Link>
         </button>
         <div onClick={() => setMenuOpen(!menuOpen)} className="md:hidden">
           {menuOpen ? (
