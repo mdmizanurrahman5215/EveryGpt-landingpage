@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .container-custom {
+    @apply max-w-[1120px] mx-auto;
+  }
+  .gradient-custom {
+    @apply bg-gradient-to-r from-[#615FFF] to-[#AD46FF] 
+  }
+}
